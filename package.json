@@ -1,0 +1,24 @@
+{
+  "name": "youtubescript-ai-workspace",
+  "version": "1.0.0",
+  "description": "YouTubeScript AI - Full-Stack Production AI YouTube Script Writer SaaS",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev"
+  },
+  "keywords": [
+    "youtube",
+    "ai",
+    "script-writer",
+    "full-stack",
+    "react",
+    "express",
+    "mongodb",
+    "openai"
+  ],
+  "author": "Google DeepMind Engineer",
+  "license": "MIT"
+}
